@@ -1,0 +1,33 @@
+{
+ "n": 4945,
+ "name": "Wood & Joinery Planner",
+ "function": "Local wood & joinery planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#f1fa8c",
+ "layout": "lamp",
+ "port": 49450,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned woodworking projects",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 78 L78 22 l14 14 L36 92 Z M70 30 l14 14 M22 92 l-4 12 12-4\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M34 84 q14-4 22-14\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"5\"/></svg>"
+}
